@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>轻录</string>
+    <key>CFBundleDisplayName</key><string>轻录</string>
+    <key>CFBundleIdentifier</key><string>local.wujimi.QingLu</string>
+    <key>CFBundleExecutable</key><string>Recorder</string>
+    <key>CFBundleIconFile</key><string>Recorder.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSAudioCaptureUsageDescription</key><string>录屏时随画面保存系统声音，可在轻录中关闭。</string>
+</dict>
+</plist>
